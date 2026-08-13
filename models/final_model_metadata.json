@@ -1,0 +1,149 @@
+{
+  "target": "G3",
+  "excluded_features": [
+    "G1",
+    "G2"
+  ],
+  "feature_columns": [
+    "school",
+    "sex",
+    "age",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Medu",
+    "Fedu",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "traveltime",
+    "studytime",
+    "failures",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "numerical_features": [
+    "age",
+    "Medu",
+    "Fedu",
+    "traveltime",
+    "studytime",
+    "failures",
+    "famrel",
+    "freetime",
+    "goout",
+    "Dalc",
+    "Walc",
+    "health",
+    "absences"
+  ],
+  "categorical_features": [
+    "school",
+    "sex",
+    "address",
+    "famsize",
+    "Pstatus",
+    "Mjob",
+    "Fjob",
+    "reason",
+    "guardian",
+    "schoolsup",
+    "famsup",
+    "paid",
+    "activities",
+    "nursery",
+    "higher",
+    "internet",
+    "romantic"
+  ],
+  "model": "RandomForestRegressor",
+  "best_params": {
+    "model__max_depth": null,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 2,
+    "model__min_samples_split": 2,
+    "model__n_estimators": 100
+  },
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42
+  },
+  "cross_validation": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "folds": [
+      {
+        "fold": 1,
+        "n_valid": 104,
+        "mae": 1.7731410897894215,
+        "mse": 5.575110356310087,
+        "rmse": 2.3611671597559725,
+        "r2": 0.3327166596893789
+      },
+      {
+        "fold": 2,
+        "n_valid": 104,
+        "mae": 1.8741479301791097,
+        "mse": 5.791465331226893,
+        "rmse": 2.4065463492787527,
+        "r2": 0.23902413841112213
+      },
+      {
+        "fold": 3,
+        "n_valid": 104,
+        "mae": 1.986153998512171,
+        "mse": 8.28368557434121,
+        "rmse": 2.8781392555505736,
+        "r2": 0.3502190694403785
+      },
+      {
+        "fold": 4,
+        "n_valid": 104,
+        "mae": 2.140306763749072,
+        "mse": 10.712824203626239,
+        "rmse": 3.2730450964852653,
+        "r2": 0.22596007490950665
+      },
+      {
+        "fold": 5,
+        "n_valid": 103,
+        "mae": 1.8364734744759015,
+        "mse": 5.859677916837164,
+        "rmse": 2.4206771608038036,
+        "r2": 0.37416620001887135
+      }
+    ],
+    "mean_mae": 1.922044651341135,
+    "mean_mse": 7.244552676468318,
+    "mean_rmse": 2.6679150043748736,
+    "mean_r2": 0.3044172284938515
+  },
+  "test_metrics": {
+    "mae": 2.007149761563223,
+    "mse": 7.831162975560563,
+    "rmse": 2.7984215149902925,
+    "r2": 0.19694513308552264
+  },
+  "reloaded_model_metrics": {
+    "mae": 2.007149761563223,
+    "mse": 7.831162975560566,
+    "rmse": 2.798421514990293,
+    "r2": 0.19694513308552242
+  },
+  "reload_verification_passed": true
+}
